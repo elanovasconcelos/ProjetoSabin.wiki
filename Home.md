@@ -4,7 +4,7 @@ O aplicativo servirá para ajudar os usuários a acharem um determinado lugar no
 
 Dentros dos parêntesis, está a prioridade das funções. Sendo (1) a maior prioridade
 
-## Lista de lugares (1)
+[## Lista de lugares (1)](https://github.com/elanovasconcelos/ProjetoSabin/wiki/Lista-de-lugares)
 
 Será apresentado uma lista com todos os lugares do hospital. Ao clicar em um item será apresentado um mapa onde é aquele lugar no hospital.
 
